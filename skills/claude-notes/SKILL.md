@@ -1,6 +1,7 @@
 ---
 name: claude-notes
 description: Research notebook grounded in the user's own sources (PDF, text, markdown). Use when the user wants to create a notebook, add documents as sources, ask questions answered with citations from those sources, or generate a summary, study guide, FAQ, briefing, or timeline from them. Talks to a locally running claude-notes app.
+license: Apache-2.0
 ---
 
 # claude-notes

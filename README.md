@@ -75,3 +75,10 @@ src/lib/store.ts         Penyimpanan lokal berbasis file di ./data
 skills/claude-notes/     Skill SKILL.md + CLI
 .claude-plugin/          Manifest plugin Claude Code
 ```
+
+## Lisensi
+
+Dilisensikan di bawah [Apache License 2.0](LICENSE). Lihat juga [NOTICE](NOTICE).
+
+claude-notes adalah proyek independen dan tidak berafiliasi dengan, didukung,
+atau disponsori oleh Anthropic. "Claude" adalah merek dagang Anthropic, PBC.

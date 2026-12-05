@@ -1,5 +1,6 @@
 {
   "name": "claude-notes",
   "description": "Source-grounded research notebook: add PDFs and text, ask questions with citations, generate summaries and study guides.",
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "license": "Apache-2.0"
 }
