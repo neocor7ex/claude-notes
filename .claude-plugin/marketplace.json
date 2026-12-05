@@ -1,0 +1,11 @@
+{
+  "name": "claude-notes",
+  "owner": { "name": "claude-notes" },
+  "plugins": [
+    {
+      "name": "claude-notes",
+      "source": "./",
+      "description": "Source-grounded research notebook: add PDFs and text, ask questions with citations, generate summaries and study guides."
+    }
+  ]
+}
